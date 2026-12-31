@@ -1,1 +1,0 @@
-# village-watch-center-sample
